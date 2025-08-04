@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Aisyah & Ari</title>
+    
+    <!-- Tautan ke Tailwind CSS & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Tautan ke Berkas CSS Kustom Anda -->
+    <link rel="stylesheet" href="style 2.css">
+</head>
+<body class="batik-bg">
+
+    <!-- Halaman Sampul (Cover) -->
+    <div id="cover" class="cover-page">
+        <div class="cover-content">
+            <p class="font-display text-xl text-amber-200">The Wedding Of</p>
+            <h1 class="font-script text-6xl gold-text-gradient my-4">Aisyah & Ari</h1>
+            <div class="my-8 text-center">
+                <p class="text-amber-200/80">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+                <p id="guest-name" class="text-amber-200 text-2xl font-bold mt-2">Nama Tamu</p>
+            </div>
+            <button id="open-invitation" class="btn-gold text-white font-bold py-3 px-8 rounded-lg text-lg">
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Konten Utama Undangan (Awalnya Tersembunyi) -->
+    <div id="main-content" class="hidden">
+        <!-- Audio Player -->
+        <audio id="background-music" loop>
+            <source src="https://cdn.pixabay.com/audio/2025/07/07/audio_33fb987155.mp3" type="audio/mpeg">
+            
+        </audio>
+        <div class="music-player">
+            <button id="music-toggle">
+                <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <svg class="pause-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+            </button>
+        </div>
+
+        <!-- Navigasi -->
+        <nav class="sticky-nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#couple" class="nav-link">Couple</a>
+            <a href="#events" class="nav-link">Events</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#wishes" class="nav-link">Wishes</a>
+        </nav>
+
+        <!-- Main Container -->
+        <div class="max-w-3xl mx-auto bg-[#4A3728] bg-opacity-50 backdrop-blur-sm shadow-2xl shadow-black/30">
+            
+            <!-- 1. Home Section -->
+            <header id="home" class="h-screen flex flex-col justify-center items-center text-center p-8 relative overflow-hidden section">
+                <div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image: url('https://images-cdn.ubuy.co.in/1480IWV4-oerju-5x3ft-wedding-backdrop-for.jpg');"></div>
+                <div class="relative z-10">
+                    <p class="font-display text-2xl md:text-3xl text-amber-200 mb-4">The Wedding Of</p>
+                    <h1 class="font-script text-6xl md:text-8xl gold-text-gradient mb-4">Aisyah & Ari</h1>
+                    <p class="text-amber-200 text-lg">22 September 2025</p>
+                </div>
+            </header>
+
+            <main class="p-6 md:p-12 space-y-20">
+                <!-- 2. Hitung Mundur -->
+                <section id="countdown-section" class="text-center section">
+                    <div id="countdown" class="flex justify-center gap-4 md:gap-8 text-center">
+                        <div class="countdown-box">
+                            <span id="days" class="countdown-number">00</span>
+                            <span class="countdown-label">Hari</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="hours" class="countdown-number">00</span>
+                            <span class="countdown-label">Jam</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="minutes" class="countdown-number">00</span>
+                            <span class="countdown-label">Menit</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="seconds" class="countdown-number">00</span>
+                            <span class="countdown-label">Detik</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. Pasangan Mempelai -->
+                <section id="couple" class="section">
+                    <div class="section-title">
+                        <h2 class="font-script text-5xl gold-text-gradient">Sang Mempelai</h2>
+                        <p class="text-amber-200 mt-2">Dengan rahmat Tuhan, kami menyatukan dua hati dalam ikatan suci pernikahan.</p>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-8 items-center justify-center">
+                        <div class="couple-card">
+                            <img src="https://png.pngtree.com/png-clipart/20221005/ourmid/pngtree-javanese-traditional-groom-png-image_6278995.png" alt="Foto Ari" class="couple-img">
+                            <h3 class="font-script text-4xl text-amber-300">Zaenal Ari Suseno</h3>
+                            <p class="font-display text-xl text-amber-200">(Ari)</p>
+                            <p class="mt-2 text-amber-200/80">Putra Dari</p>
+                            <p class="font-semibold text-amber-200">Bapak Sukirman & Ibu Suparti</p>
+                        </div>
+                        <div class="couple-card md:mt-0 mt-8">
+                            <img src="https://i.pinimg.com/170x/c2/7c/9e/c27c9e70c8d58df86f0f0fcc0853fa42.jpg" alt="Foto Aisyah" class="couple-img">
+                            <h3 class="font-script text-4xl text-amber-300">Aisyah Solikhah</h3>
+                            <p class="font-display text-xl text-amber-200">(Aisyah)</p>
+                            <p class="mt-2 text-amber-200/80">Putri dari</p>
+                            <p class="font-semibold text-amber-200">Alm. Bapak Sobirin & Ibu Sumirah</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. The Wedding Event -->
+                <section id="events" class="section">
+                    <div class="section-title">
+                        <h2 class="font-script text-5xl gold-text-gradient">Wedding Events</h2>
+                        <p class="text-amber-200 mt-2">Kami menantikan kehadiran Anda di hari bahagia kami.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="event-card">
+                            <h3 class="font-display text-3xl text-amber-300 mb-4">Akad Nikah</h3>
+                            <p class="font-semibold text-amber-200">Senin Pahing, 22 September 2025</p>
+                            <p class="text-amber-200/80">Pukul 08:00 WIB - Selesai</p>
+                            <hr class="border-amber-400/20 my-4">
+                            <p class="font-semibold text-amber-200">Kediaman Mempelai Wanita</p>
+                            <p class="text-sm text-amber-200/80">Campakoah RT 04 RW 01, Kec. Mrebet, Kab. Purbalingga</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Campakoah,Mrebet,Purbalingga" target="_blank" class="mt-4 inline-block btn-gold text-white font-semibold py-2 px-6 rounded-lg text-sm">Lihat Peta</a>
+                        </div>
+                        <div class="event-card">
+                            <h3 class="font-display text-3xl text-amber-300 mb-4">Resepsi</h3>
+                            <p class="font-semibold text-amber-200">Sabtu & Minggu, 20-21 September 2025</p>
+                            <p class="text-amber-200/80">Pagi - Selesai</p>
+                            <hr class="border-amber-400/20 my-4">
+                            <p class="font-semibold text-amber-200">Kediaman Mempelai Pria</p>
+                            <p class="text-sm text-amber-200/80">Pengalusan (Biting) RT 02 RW 03, Kec. Mrebet, Kab. Purbalingga</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Pengalusan,Mrebet,Purbalingga" target="_blank" class="mt-4 inline-block btn-gold text-white font-semibold py-2 px-6 rounded-lg text-sm">Lihat Peta</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. Photo Album -->
+                <section id="gallery" class="section">
+                    <div class="section-title">
+                        <h2 class="font-script text-5xl gold-text-gradient">Our Moments</h2>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <img src="https://placehold.co/400x500/6F4E37/FFFFFF?text=Moment+1" alt="Galeri 1" class="gallery-img">
+                        <img src="https://placehold.co/400x500/3D2B1F/FFFFFF?text=Moment+2" alt="Galeri 2" class="gallery-img">
+                        <img src="https://placehold.co/400x500/4A3728/FFFFFF?text=Moment+3" alt="Galeri 3" class="gallery-img">
+                        <img src="https://placehold.co/400x500/8B4513/FFFFFF?text=Moment+4" alt="Galeri 4" class="gallery-img">
+                    </div>
+                </section>
+
+                <!-- 6. Ayat Suci Al-Quran -->
+                <section id="quran" class="text-center section">
+                    <div class="bg-black/20 p-6 rounded-lg border border-amber-400/20">
+                        <p class="text-2xl leading-loose tracking-wider text-right mb-4 font-serif" lang="ar">وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+                        <p class="italic text-amber-200/80">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."</p>
+                        <p class="mt-4 font-display text-amber-300">(QS. Ar-Rum: 21)</p>
+                    </div>
+                </section>
+
+                <!-- 7. Wedding Gift -->
+                <section id="gift" class="text-center section">
+                     <h2 class="font-script text-5xl gold-text-gradient mb-4">Amplop Digital</h2>
+                     <p class="text-amber-200/80 max-w-xl mx-auto mb-8">Doa restu Anda adalah hadiah terindah bagi kami. Namun, jika Anda ingin memberikan tanda kasih, kami telah menyediakan sarana untuk memudahkan Anda.</p>
+                     <div class="gift-card">
+                        <p class="text-lg font-semibold text-amber-200">Bank BRI</p>
+                        <p id="account-number" class="text-2xl font-bold my-2 text-amber-300 tracking-widest">372301011711506</p>
+                        <p class="text-amber-200/80">a.n. Meliasari</p>
+                        <button id="copy-button" class="mt-4 btn-gold text-white font-semibold py-2 px-6 rounded-lg text-sm">Salin Rekening</button>
+                        <p id="copy-feedback" class="text-amber-300 text-sm mt-2 h-4"></p>
+                     </div>
+                </section>
+
+                <!-- 8. Doa & Ucapan -->
+                <section id="wishes" class="section">
+                    <div class="section-title">
+                        <h2 class="font-script text-5xl gold-text-gradient">Doa & Ucapan</h2>
+                    </div>
+                    <div class="form-card">
+                        <form id="guestbook-form">
+                            <div class="mb-4">
+                                <label for="form-guest-name" class="form-label">Nama Anda</label>
+                                <input type="text" id="form-guest-name" class="form-input" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="guest-message" class="form-label">Ucapan & Doa</label>
+                                <textarea id="guest-message" rows="4" class="form-input" required></textarea>
+                            </div>
+                            <div class="mb-6">
+                                <label class="form-label">Konfirmasi Kehadiran</label>
+                                <div class="flex items-center gap-6 mt-2">
+                                    <label class="flex items-center cursor-pointer">
+                                        <input type="radio" name="attendance" value="Hadir" class="form-radio" checked>
+                                        <span class="ml-2 text-amber-200">Hadir</span>
+                                    </label>
+                                    <label class="flex items-center cursor-pointer">
+                                        <input type="radio" name="attendance" value="Tidak Hadir" class="form-radio">
+                                        <span class="ml-2 text-amber-200">Tidak Hadir</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="w-full btn-gold text-white font-semibold py-3 px-6 rounded-lg">Kirim Ucapan</button>
+                        </form>
+                    </div>
+
+                    <div id="guestbook-display" class="mt-8 max-w-xl mx-auto space-y-4">
+                        <!-- Contoh ucapan -->
+                        <div class="wish-card">
+                            <p class="font-bold text-amber-200">Contoh nama kamu</p>
+                            <p class="text-amber-200/80 my-1">Selamat menempuh hidup baru Aisyah & Ari! Semoga menjadi keluarga yang sakinah, mawaddah, warahmah. Bahagia selalu!</p>
+                            <p class="text-xs font-semibold text-green-400 mt-2">✓ Hadir</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. Turut Mengundang -->
+                <section id="family" class="text-center section">
+                    <p class="text-amber-200/80 mb-4">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</p>
+                    <h2 class="font-script text-4xl gold-text-gradient mb-6">Turut Mengundang</h2>
+                    <div class="text-amber-200/90">
+                        <p>Keluarga Besar Bapak Sukirman & Ibu Suparti</p>
+                        <p>Keluarga Besar Alm. Bapak Sobirin & Ibu Sumirah</p>
+                    </div>
+                </section>
+
+            </main>
+
+            <footer class="text-center p-12 border-t border-amber-400/20">
+                <p class="font-display text-2xl text-amber-300 mb-2">Terima Kasih</p>
+                <h3 class="font-script text-5xl gold-text-gradient">Aisyah & Ari</h3>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Tautan ke Berkas JavaScript Anda -->
+    <script src="js 2.js"></script>
+</body>
+</html>
